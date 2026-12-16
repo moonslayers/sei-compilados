@@ -1,0 +1,1 @@
+var n={pre_inversion:`Pre-inversión`,construccion:`Construcción`,operacion:`Operación`};var r={estatal:`Estatal`,municipal:`Municipal`,federal:`Federal`};export{r as n,n as t};

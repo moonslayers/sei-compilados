@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": ["src/app/shared/components/solicitud-list/solicitud-row.component.scss"],
-  "sourcesContent": [".dropdown-item {\n  cursor: pointer;\n\n  &:hover {\n    background-color: var(--bs-body-tertiary);\n  }\n}\n"],
-  "mappings": "AAAA,CAAA,cACE,OAAA,QAEA,CAHF,aAGE,OACE,iBAAA,IAAA",
-  "names": []
-}

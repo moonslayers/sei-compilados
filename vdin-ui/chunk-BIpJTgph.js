@@ -1,0 +1,1 @@
+var p=/* @__PURE__ */ new Set([`application/pdf`,`image/png`,`image/jpeg`,`image/webp`]);var i=/* @__PURE__ */ new Set([`.pdf`,`.png`,`.jpg`,`.jpeg`,`.webp`]);function r(e){let o=(e.type||``).split(`;`)[0].trim().toLowerCase();if(o!==``)return p.has(o);let n=(e.name||``).toLowerCase();return Array.from(i).some(t=>n.endsWith(t))}export{r as t};

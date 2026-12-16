@@ -1,0 +1,1 @@
+function r(n){switch(n){case`inversor`:return`Inversor`;case`ejecutivo`:return`Ejecutivo`;case`admin`:return`Administrador`}}export{r as t};
