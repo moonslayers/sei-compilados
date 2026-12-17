@@ -1,0 +1,1 @@
+import{n as o,t as e}from"./chunk-Xe6UKI-s.js";import{n as d,t as b}from"./chunk-BBOc-E8J.js";import{En as ho}from"./main-FT3CVCL5.js";var l=class s{transform(t,r=`solicitud`,a=`class`){return r===`tramite`?a===`label`?o(t):e(t):a===`label`?b(t):d(t)}static ɵfac=function(r){return new(r||s)};static ɵpipe=ho({name:`estadoBadge`,type:s,pure:!0})};export{l as t};
